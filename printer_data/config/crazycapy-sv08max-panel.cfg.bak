@@ -5,9 +5,9 @@
 [ui]
 # Available themes: stock, dark
 # UI theme used by the panel (also selectable in Setup -> Theme).
-theme = "dark"
+theme = "stock"
 # Chamber card: "auto", "heater", or a list of up to 2 temperature sensor names.
-chamber_display = ["temperature_host Host_CPU", "temperature_sensor Chamber_Base"]
+chamber_display = ["temperature_host Host_CPU", "temperature_sensor Toolhead_MCU"]
 # UI language code, for example "en".
 language = "en"
 # Error messages containing any of these strings are ignored.
