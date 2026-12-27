@@ -1,0 +1,14 @@
+# CrazyCapy SV08 Max Panel settings
+# The panel app also updates this file when settings or the theme are changed in the app.
+# Reload before editing here, and edit settings in only one place at a time.
+
+[ui]
+# Available themes: stock, dark
+# UI theme used by the panel (also selectable in Setup -> Theme).
+theme = "dark"
+# Chamber card: "auto", "heater", or a list of up to 2 temperature sensor names.
+chamber_display = ["temperature_host Host_CPU", "temperature_sensor Chamber_Base"]
+# UI language code, for example "en".
+language = "en"
+# Error messages containing any of these strings are ignored.
+ignored_errors = ["Unknown command: LOG_Z"]
