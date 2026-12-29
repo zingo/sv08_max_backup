@@ -3,9 +3,9 @@
 # Reload before editing here, and edit settings in only one place at a time.
 
 [ui]
-# Available themes: stock, amiga41, braun, dark, eink
+# Available themes: stock, amiga41, braun, dark
 # UI theme used by the panel (also selectable in Setup -> Theme).
-theme = "dark"
+theme = "braun"
 # Chamber card: "auto", "heater", or a list of up to 2 temperature sensor names.
 chamber_display = ["temperature_host Host_CPU", "temperature_sensor Toolhead_MCU"]
 # UI language code, for example "en".
